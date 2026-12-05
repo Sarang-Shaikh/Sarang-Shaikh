@@ -9,6 +9,10 @@
   <img src="https://img.shields.io/badge/SAFe-6.0-E4572E?style=for-the-badge" alt="SAFe 6.0">
 </p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/sarangshaikh/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="Connect on LinkedIn"></a>
+</p>
+
 ## :wave: Hello
 
 I sit between business and engineering. I turn operational problems into requirements that developers, data scientists and AI engineers can build from, then stay with the work until it ships.
@@ -125,6 +129,11 @@ I sit between business and engineering. I turn operational problems into require
 - Chair, IEEE MGA Training Committee (since 2024)
 - Former global chair, IEEEmadC
 - 15+ years of volunteer leadership, managing 150+ volunteers across multiple continents
+
+## :handshake: Connect
+
+- LinkedIn: [linkedin.com/in/sarangshaikh](https://www.linkedin.com/in/sarangshaikh/)
+- Open to conversations on AI product, business and systems analysis, WhatsApp commerce and loyalty platforms
 
 ## :bulb: How I think about product
 
