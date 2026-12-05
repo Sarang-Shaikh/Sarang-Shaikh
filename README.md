@@ -11,6 +11,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sarangshaikh/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="Connect on LinkedIn"></a>
+  <a href="https://sarang-shaikh.github.io/case-studies/"><img src="https://img.shields.io/badge/Portfolio-View%20site-0F766E?style=for-the-badge" alt="View portfolio site"></a>
 </p>
 
 ## :wave: Hello
@@ -133,6 +134,7 @@ I sit between business and engineering. I turn operational problems into require
 ## :handshake: Connect
 
 - LinkedIn: [linkedin.com/in/sarangshaikh](https://www.linkedin.com/in/sarangshaikh/)
+- Portfolio site: [sarang-shaikh.github.io/case-studies](https://sarang-shaikh.github.io/case-studies/)
 - Open to conversations on AI product, business and systems analysis, WhatsApp commerce and loyalty platforms
 
 ## :bulb: How I think about product
