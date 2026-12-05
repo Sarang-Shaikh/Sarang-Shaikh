@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Sarang Shaikh, AI/ML Product Lead and Technical Business and Systems Analyst">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F8FAFC"/>
+      <stop offset="1" stop-color="#E0F2FE"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0F766E"/>
+      <stop offset="1" stop-color="#2563EB"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1200" height="8" fill="url(#accent)"/>
+  <g stroke="#94A3B8" stroke-width="1.5" fill="none" opacity="0.55">
+    <path d="M820 70 L900 120 L980 80 L1060 140 L1130 95"/>
+    <path d="M820 200 L900 120 L980 210 L1060 140 L1130 215"/>
+    <path d="M820 70 L820 200 M980 80 L980 210 M1130 95 L1130 215"/>
+  </g>
+  <g fill="#FFFFFF" stroke="url(#accent)" stroke-width="3">
+    <circle cx="820" cy="70" r="11"/>
+    <circle cx="820" cy="200" r="11"/>
+    <circle cx="900" cy="120" r="14"/>
+    <circle cx="980" cy="80" r="11"/>
+    <circle cx="980" cy="210" r="11"/>
+    <circle cx="1060" cy="140" r="14"/>
+    <circle cx="1130" cy="95" r="11"/>
+    <circle cx="1130" cy="215" r="11"/>
+  </g>
+  <text x="60" y="118" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="56" font-weight="700" fill="#0F172A">Sarang Shaikh</text>
+  <text x="60" y="164" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="25" font-weight="600" fill="#0F766E">AI/ML Product Lead</text>
+  <text x="60" y="198" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="25" font-weight="600" fill="#2563EB">Technical Business and Systems Analyst</text>
+  <text x="60" y="246" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#475569">14+ years | Fintech, payments, loyalty, retail, travel SaaS, banking | Sydney, Australia</text>
+</svg>
