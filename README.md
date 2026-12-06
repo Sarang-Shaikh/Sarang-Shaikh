@@ -27,10 +27,11 @@ I sit between business and engineering. I turn operational problems into require
 | **Markets** | Australia, UAE, Netherlands, USA, South Asia |
 | **Company types** | Enterprises (Wells Fargo, Bank of America), scale-ups (Rezdy, Storekeeper, Aryza), startups |
 | **Based in** | Sydney, Australia |
-| **On this profile** | 13 case studies, 24 toolkit resources, 4 AI product templates |
+| **On this profile** | 16 case studies, 24 toolkit resources, 5 as-is and to-be process maps, 4 elicitation guides, 4 AI product templates |
 
 ## :dart: What I focus on
 
+- **Requirements elicitation and process analysis**: workshops, interviews, document analysis, as-is and to-be mapping
 - **AI and agentic product requirements**: evals, golden sets, guardrails, groundedness, observability
 - **Conversational commerce on WhatsApp**: order status, returns, loyalty, lead funnels
 - **Workflow automation**: n8n, Zapier, Airtable, human-in-the-loop AI triage
@@ -46,6 +47,8 @@ I sit between business and engineering. I turn operational problems into require
 | :toolbox: [ba-systems-toolkit](https://github.com/Sarang-Shaikh/ba-systems-toolkit) | 24 resources: 9 eval files, 10 BA templates, 4 automation blueprints, WhatsApp requirements guide |
 | :robot: [ai-product-playbook](https://github.com/Sarang-Shaikh/ai-product-playbook) | LLM feature PRD, eval plan, AI risk register, AI-adjusted prioritisation scorecard |
 | :card_index_dividers: [case-studies](https://github.com/Sarang-Shaikh/case-studies) | 8 anonymised client engagements and 5 own products |
+| :world_map: [process-maps](https://github.com/Sarang-Shaikh/process-maps) | 5 as-is and to-be maps with step timings, deltas and measures, in Mermaid |
+| :mag_right: [requirements-elicitation](https://github.com/Sarang-Shaikh/requirements-elicitation) | Elicitation plan, workshop facilitation, interview guide, document analysis, and 3 requirements-collection case studies |
 
 ## :briefcase: Selected client work (anonymised)
 
