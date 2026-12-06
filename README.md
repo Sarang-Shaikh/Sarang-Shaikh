@@ -35,7 +35,8 @@ I sit between business and engineering. I turn operational problems into require
 - **AI and agentic product requirements**: evals, golden sets, guardrails, groundedness, observability
 - **Conversational commerce on WhatsApp**: order status, returns, loyalty, lead funnels
 - **Workflow automation**: n8n, Zapier, Airtable, human-in-the-loop AI triage
-- **Payments and loyalty platform design**: stored value, B2B2C marketplaces, payer-first thinking
+- **Payments and loyalty platform design**: stored value, points economics, B2B2C marketplaces, payer-first thinking
+- **Security and Web3 product work**: security requirements, threat modelling, token and smart contract specifications
 - **Compliance-aware delivery**: SOC 2, ISO 27001, Essential Eight, OWASP Top 10
 - **APIs and integration**: banking data feeds, Plaid APIs, Kafka, RabbitMQ, real-time supplier APIs
 - **Search and decisioning systems**: OpenSearch, ranking logic, latency analysis
@@ -49,6 +50,9 @@ I sit between business and engineering. I turn operational problems into require
 | :card_index_dividers: [case-studies](https://github.com/Sarang-Shaikh/case-studies) | 8 anonymised client engagements and 5 own products |
 | :world_map: [process-maps](https://github.com/Sarang-Shaikh/process-maps) | 5 as-is and to-be maps with step timings, deltas and measures, in Mermaid |
 | :mag_right: [requirements-elicitation](https://github.com/Sarang-Shaikh/requirements-elicitation) | Elicitation plan, workshop facilitation, interview guide, document analysis, and 3 requirements-collection case studies |
+| :gift: [loyalty-rewards-playbook](https://github.com/Sarang-Shaikh/loyalty-rewards-playbook) | 6 chapters on building loyalty and rewards platforms: programme design, points economics, architecture, ledger, 44 business rules, metrics and fraud |
+| :shield: [cybersecurity-playbook](https://github.com/Sarang-Shaikh/cybersecurity-playbook) | 60 security requirements, threat modelling, OWASP Top 10, ISO 27001, SOC 2, Essential Eight, incident response, AI and LLM security |
+| :chains: [web3-product-playbook](https://github.com/Sarang-Shaikh/web3-product-playbook) | When to use a blockchain, wallet onboarding, token design, smart contract requirements, risk and compliance |
 
 ## :briefcase: Selected client work (anonymised)
 
